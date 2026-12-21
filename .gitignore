@@ -1,0 +1,7 @@
+build/
+tools/IconGen.exe
+*.exe
+*.pdb
+*.user
+*.suo
+.vs/
