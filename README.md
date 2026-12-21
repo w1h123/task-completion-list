@@ -6,7 +6,7 @@
 
 ## 下载使用
 
-前往 **[Releases](https://github.com/w1h123/task-completion-list/releases/latest)** 下载 `划掉.exe` 即可。
+前往 **[Releases](https://github.com/w1h123/task-completion-list/releases/latest)** 下载 `HuaDiao.exe` 即可（应用内叫「划掉」）。
 
 - 双击运行，无需安装，无需联网，不需要管理员权限。
 - 适用于 Windows 10 / 11（使用系统自带的 .NET Framework 4.x）。
